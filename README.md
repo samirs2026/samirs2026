@@ -19,10 +19,7 @@ Turns a venue's menu into a guide that highlights what each guest avoids and hel
 
 Guided eye-level walkthroughs of the routes into buildings, helping guests, riders and couriers reach the right entrance.
 
-**[Try the live demo](https://demo.doorgraph.app)**
-
 <a href="https://demo.doorgraph.app"><img width="48%" alt="A Doorgraph walkthrough" src="https://github.com/user-attachments/assets/053e910a-a2a5-4f43-970b-913cd3530a19"></a>
 
 ---
 
-The code for both is private. Happy to walk you through it.
