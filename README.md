@@ -1,6 +1,8 @@
 ### Hi, I'm Samir
 
-Founder, building something new. Previously founder at Profilebridge (AI Doc Processing) and Spoky (Enterprise Communication). Two side projects I worked on since then using Claude code focusing on some problems that annoy me: 
+Founder, building something new. Previously founder at Profilebridge (AI document processing) and Spoky (enterprise communication).
+
+Since then I've built two side projects with Claude Code, each tackling problems that I've personally faced: 
 
 ## Picko: a personal dining guide for hospitality
 
